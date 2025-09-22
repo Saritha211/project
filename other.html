@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animal Finder</title>
+  <link rel="stylesheet" href="others.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">🐾 Animal Haven</div>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Adopt</a>
+    <a href="#">About</a>
+  </nav>
+  <div class="actions">
+    <button>Save Search</button>
+  </div>
+</header>
+
+<div class="container">
+  <!-- Filters -->
+  <aside class="filters">
+    <h3>Filters</h3>
+
+    <label>Type</label>
+    <select id="typeSelect">
+      <option value="any">Any</option>
+      <option value="Rabbit">Rabbit</option>
+      <option value="Bird">Bird</option>
+      <option value="Barnyard">Barnyard</option>
+      <option value="Horse">Horse</option>
+    </select>
+
+    <label>Breed / Species</label>
+    <input type="text" id="breedInput" placeholder="Enter breed or species">
+
+    <label>Age</label>
+    <select id="ageSelect">
+      <option value="any">Any</option>
+      <option value="Baby">Baby</option>
+      <option value="Young">Young</option>
+      <option value="Adult">Adult</option>
+      <option value="Senior">Senior</option>
+    </select>
+
+    <label>Size</label>
+    <select id="sizeSelect">
+      <option value="any">Any</option>
+      <option value="Small">Small</option>
+      <option value="Medium">Medium</option>
+      <option value="Large">Large</option>
+    </select>
+
+    <label>Gender</label>
+    <select id="genderSelect">
+      <option value="any">Any</option>
+      <option value="Male">Male</option>
+      <option value="Female">Female</option>
+    </select>
+
+    <label>Color / Feather / Fur</label>
+    <select id="colorSelect">
+      <option value="any">Any</option>
+      <option value="White">White</option>
+      <option value="Black">Black</option>
+      <option value="Brown">Brown</option>
+      <option value="Grey">Grey</option>
+      <option value="Pink">Pink</option>
+      <option value="Green">Green</option>
+      <option value="Mixed">Mixed</option>
+    </select>
+
+    <label>Sort By</label>
+    <select id="sortSelect">
+      <option value="none">None</option>
+      <option value="distance">Distance (Nearest)</option>
+      <option value="age">Age (Youngest)</option>
+    </select>
+  </aside>
+
+  <!-- Animal Cards -->
+  <main class="pet-list" id="petList">
+
+    <!-- Rabbits -->
+    <div class="pet-card" data-type="Rabbit" data-breed="Dutch" data-age="Young" data-size="Small" data-gender="Male" data-color="White">
+      <div class="type-badge"></div>
+      <img src="rabbit.jpeg" alt="Rabbit">
+      <h4>BunBun</h4>
+      <p>Young • Dutch • Male • White</p>
+      <p>2 miles away</p>
+    </div>
+    <div class="pet-card" data-type="Rabbit" data-breed="Lionhead" data-age="Adult" data-size="Small" data-gender="Female" data-color="Brown">
+      <div class="type-badge"></div>
+      <img src="rabbit1.jpeg" alt="Rabbit">
+      <h4>Lola</h4>
+      <p>Adult • Lionhead • Female • Brown</p>
+      <p>4 miles away</p>
+    </div>
+
+    <!-- Birds -->
+    <div class="pet-card" data-type="Bird" data-breed="Parakeet" data-age="Young" data-size="Small" data-gender="Male" data-color="Green">
+      <div class="type-badge"></div>
+      <img src="bird.jpeg" alt="Bird">
+      <h4>Kiwi</h4>
+      <p>Young • Parakeet • Male • Green</p>
+      <p>3 miles away</p>
+    </div>
+    <div class="pet-card" data-type="Bird" data-breed="Cockatiel" data-age="Adult" data-size="Small" data-gender="Female" data-color="Grey">
+      <div class="type-badge"></div>
+      <img src="bird1.jpeg" alt="Bird">
+      <h4>Sunny</h4>
+      <p>Adult • Cockatiel • Female • Grey</p>
+      <p>5 miles away</p>
+    </div>
+
+    <!-- Barnyard -->
+    <div class="pet-card" data-type="Barnyard" data-breed="Goat" data-age="Adult" data-size="Medium" data-gender="Male" data-color="White">
+      <div class="type-badge"></div>
+      <img src="goat.jpeg" alt="Barnyard">
+      <h4>Goaty</h4>
+      <p>Adult • Goat • Male • White</p>
+      <p>6 miles away</p>
+    </div>
+    <div class="pet-card" data-type="Barnyard" data-breed="Pig" data-age="Young" data-size="Medium" data-gender="Female" data-color="Pink">
+      <div class="type-badge"></div>
+      <img src="pig.jpeg" alt="Barnyard">
+      <h4>Piggy</h4>
+      <p>Young • Pig • Female • Pink</p>
+      <p>4 miles away</p>
+    </div>
+
+    <!-- Horses -->
+    <div class="pet-card" data-type="Horse" data-breed="Arabian" data-age="Adult" data-size="Large" data-gender="Female" data-color="Brown">
+      <div class="type-badge"></div>
+      <img src="horse1.jpeg" alt="Horse">
+      <h4>Star</h4>
+      <p>Adult • Arabian • Female • Brown</p>
+      <p>7 miles away</p>
+    </div>
+    <div class="pet-card" data-type="Horse" data-breed="Thoroughbred" data-age="Young" data-size="Large" data-gender="Male" data-color="Black">
+      <div class="type-badge"></div>
+      <img src="horse.jpeg" alt="Horse">
+      <h4>Blaze</h4>
+      <p>Young • Thoroughbred • Male • Black</p>
+      <p>5 miles away</p>
+    </div>
+
+  </main>
+</div>
+
+<!-- Modal -->
+<div id="petModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <img id="modalImg" src="" alt="Pet Image">
+    <h4 id="modalName"></h4>
+    <p id="modalDetails"></p>
+    <p id="modalDistance"></p>
+  </div>
+</div>
+
+<script src="others.js"></script>
+</body>
+</html>

@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cat Finder</title>
+  <link rel="stylesheet" href="cat.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">🐾 Purrfect Homes</div>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Adopt</a>
+    <a href="#">About</a>
+  </nav>
+  <div class="actions">
+    <button>Save Search</button>
+  </div>
+</header>
+
+<div class="container">
+  <!-- Filters -->
+  <aside class="filters">
+    <h3>Filters</h3>
+
+    <label>Breed</label>
+    <select id="breedSelect">
+      <option value="any">Any</option>
+      <option value="Siamese">Siamese</option>
+      <option value="Persian">Persian</option>
+      <option value="Maine Coon">Maine Coon</option>
+      <option value="Ragdoll">Ragdoll</option>
+      <option value="Bengal">Bengal</option>
+      <option value="Sphynx">Sphynx</option>
+      <option value="British Shorthair">British Shorthair</option>
+      <option value="Scottish Fold">Scottish Fold</option>
+      <option value="Abyssinian">Abyssinian</option>
+      <option value="Russian Blue">Russian Blue</option>
+    </select>
+
+    <label>Age</label>
+    <select id="ageSelect">
+      <option value="any">Any</option>
+      <option value="Kitten">Kitten</option>
+      <option value="Young">Young</option>
+      <option value="Adult">Adult</option>
+      <option value="Senior">Senior</option>
+    </select>
+
+    <label>Size</label>
+    <select id="sizeSelect">
+      <option value="any">Any</option>
+      <option value="Small">Small</option>
+      <option value="Medium">Medium</option>
+      <option value="Large">Large</option>
+    </select>
+
+    <label>Gender</label>
+    <select id="genderSelect">
+      <option value="any">Any</option>
+      <option value="Male">Male</option>
+      <option value="Female">Female</option>
+    </select>
+
+    <label>Color</label>
+    <select id="colorSelect">
+      <option value="any">Any</option>
+      <option value="Black">Black</option>
+      <option value="White">White</option>
+      <option value="Brown">Brown</option>
+      <option value="Grey">Grey</option>
+      <option value="Orange">Orange</option>
+      <option value="Mixed">Mixed</option>
+    </select>
+  </aside>
+
+  <!-- Cats -->
+  <main class="pet-list" id="petList">
+    <!-- Original 10 Cats -->
+    <div class="pet-card" data-breed="Siamese" data-age="Kitten" data-size="Small" data-gender="Male" data-color="Cream">
+      <img src="cat1.jpeg" alt="Cat">
+      <h4>Leo</h4>
+      <p>Kitten • Siamese • Male • Cream</p>
+      <p>3 miles away</p>
+    </div>
+    <div class="pet-card" data-breed="Persian" data-age="Adult" data-size="Medium" data-gender="Female" data-color="White">
+      <img src="cat2.jpeg" alt="Cat">
+      <h4>Luna</h4>
+      <p>Adult • Persian • Female • White</p>
+      <p>5 miles away</p>
+    </div>
+    <div class="pet-card" data-breed="Maine Coon" data-age="Young" data-size="Large" data-gender="Male" data-color="Brown">
+      <img src="cat3.jpeg" alt="Cat">
+      <h4>Max</h4>
+      <p>Young • Maine Coon • Male • Brown</p>
+      <p>7 miles away</p>
+    </div>
+    <div class="pet-card" data-breed="Ragdoll" data-age="Adult" data-size="Large" data-gender="Female" data-color="Grey">
+      <img src="cat4.jpeg" alt="Cat">
+      <h4>Misty</h4>
+      <p>Adult • Ragdoll • Female • Grey</p>
+      <p>4 miles away</p>
+    </div>
+    <div class="pet-card" data-breed="Bengal" data-age="Kitten" data-size="Medium" data-gender="Male" data-color="Orange">
+      <img src="cat5.jpeg" alt="Cat">
+      <h4>Simba</h4>
+      <p>Kitten • Bengal • Male • Orange</p>
+      <p>6 miles away</p>
+    </div>
+    <div class="pet-card" data-breed="Sphynx" data-age="Adult" data-size="Medium" data-gender="Female" data-color="Grey">
+      <img src="cat6.jpeg" alt="Cat">
+      <h4>Cleo</h4>
+      <p>Adult • Sphynx • Female • Grey</p>
+      <p>5 miles away</p>
+    </div>
+    <div class="pet-card" data-breed="British Shorthair" data-age="Senior" data-size="Medium" data-gender="Male" data-color="Blue">
+      <img src="cat7.jpeg" alt="Cat">
+      <h4>Oliver</h4>
+      <p>Senior • British Shorthair • Male • Blue</p>
+      <p>8 miles away</p>
+    </div>
+    <div class="pet-card" data-breed="Scottish Fold" data-age="Young" data-size="Small" data-gender="Female" data-color="White">
+      <img src="cat8.jpeg" alt="Cat">
+      <h4>Daisy</h4>
+      <p>Young • Scottish Fold • Female • White</p>
+      <p>3 miles away</p>
+    </div>
+    <div class="pet-card" data-breed="Abyssinian" data-age="Adult" data-size="Medium" data-gender="Male" data-color="Brown">
+      <img src="cat9.jpeg" alt="Cat">
+      <h4>Simba</h4>
+      <p>Adult • Abyssinian • Male • Brown</p>
+      <p>7 miles away</p>
+    </div>
+    <div class="pet-card" data-breed="Russian Blue" data-age="Senior" data-size="Medium" data-gender="Female" data-color="Grey">
+      <img src="cat10" alt="Cat">
+      <h4>Lily</h4>
+      <p>Senior • Russian Blue • Female • Grey</p>
+      <p>6 miles away</p>
+    </div>
+
+    <!-- 10 New Cats -->
+    <div class="pet-card" data-breed="Siamese" data-age="Adult" data-size="Medium" data-gender="Female" data-color="White">
+      <img src="cat11.jpeg" alt="Cat">
+      <h4>Chloe</h4>
+      <p>Adult • Siamese • Female • White</p>
+      <p>5 miles away</p>
+    </div>
+    <div class="pet-card" data-breed="Persian" data-age="Kitten" data-size="Small" data-gender="Male" data-color="Cream">
+      <img src="cat12.jpeg" alt="Cat">
+      <h4>Oliver</h4>
+      <p>Kitten • Persian • Male • Cream</p>
+      <p>4 miles away</p>
+    </div>
+    <div class="pet-card" data-breed="Maine Coon" data-age="Adult" data-size="Large" data-gender="Female" data-color="Brown">
+      <img src="cat13.jpeg" alt="Cat">
+      <h4>Gracie</h4>
+      <p>Adult • Maine Coon • Female • Brown</p>
+      <p>7 miles away</p>
+    </div>
+    <div class="pet-card" data-breed="Ragdoll" data-age="Kitten" data-size="Medium" data-gender="Male" data-color="Grey">
+      <img src="cat14.jpeg" alt="Cat">
+      <h4>Rocky</h4>
+      <p>Kitten • Ragdoll • Male • Grey</p>
+      <p>3 miles away</p>
+    </div>
+    <div class="pet-card" data-breed="Bengal" data-age="Adult" data-size="Medium" data-gender="Female" data-color="Orange">
+      <img src="cat15.jpeg" alt="Cat">
+      <h4>Maya</h4>
+      <p>Adult • Bengal • Female • Orange</p>
+      <p>6 miles away</p>
+    </div>
+    <div class="pet-card" data-breed="Sphynx" data-age="Young" data-size="Small" data-gender="Male" data-color="Grey">
+      <img src="cat16.jpeg" alt="Cat">
+      <h4>Leo</h4>
+      <p>Young • Sphynx • Male • Grey</p>
+      <p>4 miles away</p>
+    </div>
+    <div class="pet-card" data-breed="British Shorthair" data-age="Adult" data-size="Medium" data-gender="Female" data-color="Blue">
+      <img src="cat17.jpeg" alt="Cat">
+      <h4>Sophie</h4>
+      <p>Adult • British Shorthair • Female • Blue</p>
+      <p>7 miles away</p>
+    </div>
+    <div class="pet-card" data-breed="Scottish Fold" data-age="Senior" data-size="Medium" data-gender="Male" data-color="White">
+      <img src="cat18.jpeg" alt="Cat">
+      <h4>Jack</h4>
+      <p>Senior • Scottish Fold • Male • White</p>
+      <p>6 miles away</p>
+    </div>
+    <div class="pet-card" data-breed="Abyssinian" data-age="Kitten" data-size="Small" data-gender="Female" data-color="Brown">
+      <img src="cat19.jpeg" alt="Cat">
+      <h4>Molly</h4>
+      <p>Kitten • Abyssinian • Female • Brown</p>
+      <p>3 miles away</p>
+    </div>
+    <div class="pet-card" data-breed="Russian Blue" data-age="Young" data-size="Medium" data-gender="Male" data-color="Grey">
+      <img src="cat20.jpeg" alt="Cat">
+      <h4>Oscar</h4>
+      <p>Young • Russian Blue • Male • Grey</p>
+      <p>5 miles away</p>
+    </div>
+
+  </main>
+</div>
+
+<!-- Modal -->
+<div id="petModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <img id="modalImg" src="" alt="Pet Image">
+    <h4 id="modalName"></h4>
+    <p id="modalDetails"></p>
+    <p id="modalDistance"></p>
+  </div>
+</div>
+
+<script src="cat.js"></script>
+</body>
+</html>

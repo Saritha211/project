@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dog Adoption</title>
+  <link rel="stylesheet" href="dog.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">🐾 Pet Adoption</div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Dogs</a>
+      <a href="#">Cats</a>
+      <a href="#">About</a>
+    </nav>
+    <div class="actions">
+      <button>Login</button>
+    </div>
+  </header>
+
+  <!-- Layout -->
+  <div class="container">
+    <!-- Filters Sidebar -->
+    <aside class="filters">
+      <h3>Filter Dogs</h3>
+      <label for="breedSelect">Breed</label>
+      <select id="breedSelect">
+        <option value="any">Any</option>
+        <option value="labrador">Labrador</option>
+        <option value="beagle">Beagle</option>
+        <option value="german">German Shepherd</option>
+        <option value="bulldog">Bulldog</option>
+        <option value="pug">Pug</option>
+        <option value="husky">Siberian Husky</option>
+        <option value="golden">Golden Retriever</option>
+        <option value="chihuahua">Chihuahua</option>
+        <option value="rottweiler">Rottweiler</option>
+        <option value="boxer">Boxer</option>
+      </select>
+
+      <label for="ageSelect">Age</label>
+      <select id="ageSelect">
+        <option value="any">Any</option>
+        <option value="puppy">Puppy</option>
+        <option value="young">Young</option>
+        <option value="adult">Adult</option>
+        <option value="senior">Senior</option>
+      </select>
+
+      <label for="sizeSelect">Size</label>
+      <select id="sizeSelect">
+        <option value="any">Any</option>
+        <option value="small">Small</option>
+        <option value="medium">Medium</option>
+        <option value="large">Large</option>
+      </select>
+
+      <label for="genderSelect">Gender</label>
+      <select id="genderSelect">
+        <option value="any">Any</option>
+        <option value="male">Male</option>
+        <option value="female">Female</option>
+      </select>
+
+      <label for="colorSelect">Color</label>
+      <select id="colorSelect">
+        <option value="any">Any</option>
+        <option value="black">Black</option>
+        <option value="brown">Brown</option>
+        <option value="white">White</option>
+        <option value="golden">Golden</option>
+        <option value="mixed">Mixed</option>
+        <option value="yellow">Yellow</option>
+      </select>
+
+      <label for="sortSelect">Sort By</label>
+      <select id="sortSelect">
+        <option value="default">Default</option>
+        <option value="newest">Newest</option>
+        <option value="oldest">Oldest</option>
+        <option value="random">Random</option>
+      </select>
+    </aside>
+
+    <!-- Pet List -->
+    <section class="pet-list">
+      <!-- 33 Dogs -->
+      <div class="pet-card" data-breed="labrador" data-age="puppy" data-size="large" data-gender="female" data-color="golden">
+        <img src="https://placedog.net/400/300?id=27" alt="Dog">
+        <h4>Vicky</h4>
+        <p>Golden Labrador Puppy</p>
+        <p>2 km away</p>
+      </div>
+
+      <div class="pet-card" data-breed="labrador" data-age="puppy" data-size="large" data-gender="male" data-color="black">
+        <img src="https://placedog.net/400/300?id=1" alt="Dog">
+        <h4>Max</h4>
+        <p>Black Labrador Puppy</p>
+        <p>2 km away</p>
+      </div>
+
+      <div class="pet-card" data-breed="beagle" data-age="adult" data-size="medium" data-gender="female" data-color="brown">
+        <img src="https://placedog.net/400/300?id=2" alt="Dog">
+        <h4>Bella</h4>
+        <p>Brown Beagle Adult</p>
+        <p>5 km away</p>
+      </div>
+
+      <div class="pet-card" data-breed="german" data-age="adult" data-size="large" data-gender="male" data-color="black">
+        <img src="https://placedog.net/400/300?id=3" alt="Dog">
+        <h4>Rocky</h4>
+        <p>German Shepherd Adult</p>
+        <p>3 km away</p>
+      </div>
+
+      <div class="pet-card" data-breed="bulldog" data-age="puppy" data-size="medium" data-gender="female" data-color="white">
+        <img src="https://placedog.net/400/300?id=4" alt="Dog">
+        <h4>Daisy</h4>
+        <p>White Bulldog Puppy</p>
+        <p>4 km away</p>
+      </div>
+
+      <div class="pet-card" data-breed="pug" data-age="adult" data-size="small" data-gender="male" data-color="brown">
+        <img src="https://placedog.net/400/300?id=5" alt="Dog">
+        <h4>Pugsly</h4>
+        <p>Brown Pug Adult</p>
+        <p>6 km away</p>
+      </div>
+
+      <div class="pet-card" data-breed="husky" data-age="young" data-size="large" data-gender="female" data-color="white">
+        <img src="https://placedog.net/400/300?id=6" alt="Dog">
+        <h4>Maya</h4>
+        <p>White Siberian Husky Young</p>
+        <p>3 km away</p>
+      </div>
+
+      <div class="pet-card" data-breed="golden" data-age="adult" data-size="large" data-gender="male" data-color="golden">
+        <img src="https://placedog.net/400/300?id=7" alt="Dog">
+        <h4>Maxwell</h4>
+        <p>Golden Retriever Adult</p>
+        <p>7 km away</p>
+      </div>
+
+      <div class="pet-card" data-breed="chihuahua" data-age="puppy" data-size="small" data-gender="female" data-color="brown">
+        <img src="https://placedog.net/400/300?id=8" alt="Dog">
+        <h4>Rosie</h4>
+        <p>Brown Chihuahua Puppy</p>
+        <p>2 km away</p>
+      </div>
+
+      <div class="pet-card" data-breed="rottweiler" data-age="adult" data-size="large" data-gender="male" data-color="black">
+        <img src="https://placedog.net/400/300?id=9" alt="Dog">
+        <h4>Thor</h4>
+        <p>Black Rottweiler Adult</p>
+        <p>8 km away</p>
+      </div>
+
+      <div class="pet-card" data-breed="boxer" data-age="senior" data-size="large" data-gender="male" data-color="mixed">
+        <img src="https://placedog.net/400/300?id=10" alt="Dog">
+        <h4>Rocko</h4>
+        <p>Mixed Boxer Senior</p>
+        <p>10 km away</p>
+      </div>
+
+      <div class="pet-card" data-breed="labrador" data-age="young" data-size="large" data-gender="female" data-color="yellow">
+        <img src="https://placedog.net/400/300?id=11" alt="Dog">
+        <h4>Luna</h4>
+        <p>Yellow Labrador Young</p>
+        <p>5 km away</p>
+      </div>
+
+      <div class="pet-card" data-breed="beagle" data-age="puppy" data-size="medium" data-gender="male" data-color="brown">
+        <img src="https://placedog.net/400/300?id=12" alt="Dog">
+        <h4>Charlie</h4>
+        <p>Brown Beagle Puppy</p>
+        <p>3 km away</p>
+      </div>
+
+      <div class="pet-card" data-breed="pug" data-age="young" data-size="small" data-gender="female" data-color="white">
+        <img src="https://placedog.net/400/300?id=13" alt="Dog">
+        <h4>Lilly</h4>
+        <p>White Pug Young</p>
+        <p>4 km away</p>
+      </div>
+
+      <!-- 20 New Pets -->
+      <div class="pet-card" data-breed="labrador" data-age="adult" data-size="large" data-gender="male" data-color="black">
+        <img src="https://placedog.net/400/300?id=14" alt="Dog">
+        <h4>Buddy</h4>
+        <p>Black Labrador Adult</p>
+        <p>6 km away</p>
+      </div>
+
+      <div class="pet-card" data-breed="beagle" data-age="young" data-size="medium" data-gender="female" data-color="brown">
+        <img src="https://placedog.net/400/300?id=15" alt="Dog">
+        <h4>Molly</h4>
+        <p>Brown Beagle Young</p>
+        <p>4 km away</p>
+      </div>
+
+      <div class="pet-card" data-breed="german" data-age="puppy" data-size="large" data-gender="male" data-color="black">
+        <img src="https://placedog.net/400/300?id=16" alt="Dog">
+        <h4>Zeus</h4>
+        <p>Black German Shepherd Puppy</p>
+        <p>5 km away</p>
+      </div>
+
+      <div class="pet-card" data-breed="bulldog" data-age="adult" data-size="medium" data-gender="female" data-color="white">
+        <img src="https://placedog.net/400/300?id=17" alt="Dog">
+        <h4>Dolly</h4>
+        <p>White Bulldog Adult</p>
+        <p>3 km away</p>
+      </div>
+
+      <div class="pet-card" data-breed="pug" data-age="puppy" data-size="small" data-gender="male" data-color="brown">
+        <img src="https://placedog.net/400/300?id=18" alt="Dog">
+        <h4>Rocky Jr.</h4>
+        <p>Brown Pug Puppy</p>
+        <p>2 km away</p>
+      </div>
+
+      <div class="pet-card" data-breed="husky" data-age="adult" data-size="large" data-gender="female" data-color="white">
+        <img src="https://placedog.net/400/300?id=19" alt="Dog">
+        <h4>Frosty</h4>
+        <p>White Siberian Husky Adult</p>
+        <p>5 km away</p>
+      </div>
+
+      <div class="pet-card" data-breed="golden" data-age="young" data-size="large" data-gender="male" data-color="golden">
+        <img src="https://placedog.net/400/300?id=20" alt="Dog">
+        <h4>Sunny</h4>
+        <p>Golden Retriever Young</p>
+        <p>6 km away</p>
+      </div>
+
+      <div class="pet-card" data-breed="chihuahua" data-age="adult" data-size="small" data-gender="female" data-color="brown">
+        <img src="https://placedog.net/400/300?id=21" alt="Dog">
+        <h4>Pepper</h4>
+        <p>Brown Chihuahua Adult</p>
+        <p>4 km away</p>
+      </div>
+
+      <div class="pet-card" data-breed="rottweiler" data-age="puppy" data-size="large" data-gender="male" data-color="black">
+        <img src="https://placedog.net/400/300?id=22" alt="Dog">
+        <h4>Bruno</h4>
+        <p>Black Rottweiler Puppy</p>
+        <p>3 km away</p>
+      </div>
+
+      <div class="pet-card" data-breed="boxer" data-age="adult" data-size="large" data-gender="male" data-color="mixed">
+        <img src="https://placedog.net/400/300?id=23" alt="Dog">
+        <h4>Champ</h4>
+        <p>Mixed Boxer Adult</p>
+        <p>7 km away</p>
+      </div>
+
+      <div class="pet-card" data-breed="labrador" data-age="puppy" data-size="large" data-gender="female" data-color="yellow">
+        <img src="https://placedog.net/400/300?id=24" alt="Dog">
+        <h4>Lola</h4>
+        <p>Yellow Labrador Puppy</p>
+        <p>2 km away</p>
+      </div>
+
+      <div class="pet-card" data-breed="beagle" data-age="adult" data-size="medium" data-gender="male" data-color="brown">
+        <img src="https://placedog.net/400/300?id=25" alt="Dog">
+        <h4>Bingo</h4>
+        <p>Brown Beagle Adult</p>
+        <p>5 km away</p>
+      </div>
+
+      <div class="pet-card" data-breed="pug" data-age="young" data-size="small" data-gender="female" data-color="white">
+        <img src="https://placedog.net/400/300?id=26" alt="Dog">
+        <h4>Coco</h4>
+        <p>White Pug Young</p>
+        <p>4 km away</p>
+      </div>
+
+      <div class="pet-card" data-breed="german" data-age="senior" data-size="large" data-gender="male" data-color="black">
+        <img src="https://placedog.net/400/300?id=27" alt="Dog">
+        <h4>Hunter</h4>
+        <p>Black German Shepherd Senior</p>
+        <p>8 km away</p>
+      </div>
+
+      <div class="pet-card" data-breed="bulldog" data-age="young" data-size="medium" data-gender="female" data-color="white">
+        <img src="https://placedog.net/400/300?id=28" alt="Dog">
+        <h4>Sadie</h4>
+        <p>White Bulldog Young</p>
+        <p>3 km away</p>
+      </div>
+
+      <div class="pet-card" data-breed="husky" data-age="puppy" data-size="large" data-gender="male" data-color="white">
+        <img src="https://placedog.net/400/300?id=29" alt="Dog">
+        <h4>Ice</h4>
+        <p>White Siberian Husky Puppy</p>
+        <p>2 km away</p>
+      </div>
+
+      <div class="pet-card" data-breed="golden" data-age="adult" data-size="large" data-gender="female" data-color="golden">
+        <img src="https://placedog.net/400/300?id=30" alt="Dog">
+        <h4>Amber</h4>
+        <p>Golden Retriever Adult</p>
+        <p>5 km away</p>
+      </div>
+
+      <div class="pet-card" data-breed="chihuahua" data-age="puppy" data-size="small" data-gender="male" data-color="brown">
+        <img src="https://placedog.net/400/300?id=31" alt="Dog">
+        <h4>Toby</h4>
+        <p>Brown Chihuahua Puppy</p>
+        <p>2 km away</p>
+      </div>
+
+      <div class="pet-card" data-breed="rottweiler" data-age="senior" data-size="large" data-gender="male" data-color="black">
+        <img src="https://placedog.net/400/300?id=32" alt="Dog">
+        <h4>Bear</h4>
+        <p>Black Rottweiler Senior</p>
+        <p>8 km away</p>
+      </div>
+
+      <div class="pet-card" data-breed="boxer" data-age="young" data-size="large" data-gender="female" data-color="mixed">
+        <img src="https://placedog.net/400/300?id=33" alt="Dog">
+        <h4>Stella</h4>
+        <p>Mixed Boxer Young</p>
+        <p>3 km away</p>
+      </div>
+    </section>
+  </div>
+
+  <!-- Modal -->
+  <div id="dogModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <img id="modalImg" src="" alt="Dog">
+      <h2 id="modalName"></h2>
+      <p id="modalDetails"></p>
+      <p id="modalDistance"></p>
+      <div class="modal-buttons">
+        <button id="prevBtn">⬅ Prev</button>
+        <button id="adoptBtn">Adopt Me 🐾</button>
+        <button id="nextBtn">Next ➡</button>
+        <button id="closeBtn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="dog.js"></script>
+</body>
+</html>

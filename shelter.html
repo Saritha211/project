@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Search for Animal Shelters or Rescues</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f4f7;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 900px;
+      margin: 50px auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    h2 {
+      margin-bottom: 20px;
+      color: #333;
+    }
+    .search-box {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+    .search-box input {
+      flex: 1;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 16px;
+    }
+    .search-box button {
+      background: #6200ea;
+      color: #fff;
+      border: none;
+      border-radius: 25px;
+      padding: 12px 25px;
+      font-size: 16px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .search-box button:hover {
+      background: #4b00b8;
+    }
+    .results {
+      margin-top: 15px;
+      font-size: 18px;
+      color: #444;
+    }
+    .breadcrumb {
+      margin-bottom: 10px;
+    }
+    .breadcrumb a {
+      color: #6200ea;
+      text-decoration: none;
+    }
+    .breadcrumb a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="#">Home</a> ›
+    </div>
+    <h2>Search for Animal Shelters or Rescues</h2>
+    <div class="search-box">
+      <input type="text" id="location" placeholder="Enter City, State, or ZIP">
+      <span style="align-self:center;">or</span>
+      <input type="text" id="name" placeholder="Enter Shelter or Rescue Name">
+      <button onclick="searchShelters()">🔍 SEARCH</button>
+    </div>
+    <div id="results" class="results">0 Results</div>
+  </div>
+
+  <script>
+    function searchShelters() {
+      const location = document.getElementById("location").value.trim();
+      const name = document.getElementById("name").value.trim();
+      const results = document.getElementById("results");
+
+      if(location || name) {
+        results.textContent = `Showing results for "${location || name}"`;
+      } else {
+        results.textContent = "0 Results";
+      }
+    }
+  </script>
+</body>
+</html>
